@@ -16,7 +16,7 @@ from pathlib import Path
 
 AQUI = Path(__file__).resolve().parent.parent
 BASE = "https://gonzoas.github.io/gridiron-legacy-web/restaurant/"
-EN_TIENDA = False
+EN_TIENDA = True
 APP_STORE = "https://apps.apple.com/app/id6837590282"
 TESTFLIGHT = "https://testflight.apple.com/join/qAFP9WFC"
 PLATOS = ("quesadilla chilaquiles birria ceviche carbonara bibimbap biryani bourguignon barco_sushi cheeseburger "
