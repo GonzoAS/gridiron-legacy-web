@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Pixel Football · La carrera de un quarterback</title>
-<meta name="description" content="Vive la carrera entera de un quarterback, del college al Salón de la Fama. Cada down tuyo se juega. Pixel art para iPhone.">
+<meta name="description" content="Vive la carrera entera de un quarterback, del college al Salón de la Fama. Cada down tuyo se juega. Pixel art para iPhone y Android.">
 <meta name="apple-itunes-app" content="app-id=6816288775">
 <meta property="og:title" content="Pixel Football · La carrera de un quarterback">
 <meta property="og:description" content="Cada down tuyo se juega. Del college al Salón de la Fama. Gratis en la App Store.">
@@ -155,8 +155,8 @@ footer a{color:var(--texto);text-decoration:none}footer a:hover{color:var(--oro)
   <a class="get" href="https://apps.apple.com/app/id6816288775">Descargar</a>
 </header>
 <div class="cinta" aria-hidden="true"><div class="corre">
-  <span>Ya en la App Store · versión 1.15</span><span>+10K descargas en iOS</span><span>Muy pronto en Android</span><span>Nuevo: dilemas y pase por toque</span><span>1ro y 10 · cada down es tuyo</span><span>Edita los 32 equipos</span><span>College → Draft → Salón de la Fama</span><span>Pretemporada, draft de cinco rondas y Gran Partido</span><span>32 equipos · 53 por roster</span><span>100 logros de Game Center</span><span>Sin anuncios · sin cuenta</span><span>Muy pronto: guardar a medio partido</span>
-  <span>Ya en la App Store · versión 1.15</span><span>+10K descargas en iOS</span><span>Muy pronto en Android</span><span>Nuevo: dilemas y pase por toque</span><span>1ro y 10 · cada down es tuyo</span><span>Edita los 32 equipos</span><span>College → Draft → Salón de la Fama</span><span>Pretemporada, draft de cinco rondas y Gran Partido</span><span>32 equipos · 53 por roster</span><span>100 logros de Game Center</span><span>Sin anuncios · sin cuenta</span><span>Muy pronto: guardar a medio partido</span>
+  <span>Ya en la App Store · versión 1.15</span><span>+10K descargas en iOS</span><span>Ya en Google Play</span><span>Nuevo: dilemas y pase por toque</span><span>1ro y 10 · cada down es tuyo</span><span>Edita los 32 equipos</span><span>College → Draft → Salón de la Fama</span><span>Pretemporada, draft de cinco rondas y Gran Partido</span><span>32 equipos · 53 por roster</span><span>100 logros de Game Center</span><span>Sin anuncios · sin cuenta</span><span>Muy pronto: guardar a medio partido</span>
+  <span>Ya en la App Store · versión 1.15</span><span>+10K descargas en iOS</span><span>Ya en Google Play</span><span>Nuevo: dilemas y pase por toque</span><span>1ro y 10 · cada down es tuyo</span><span>Edita los 32 equipos</span><span>College → Draft → Salón de la Fama</span><span>Pretemporada, draft de cinco rondas y Gran Partido</span><span>32 equipos · 53 por roster</span><span>100 logros de Game Center</span><span>Sin anuncios · sin cuenta</span><span>Muy pronto: guardar a medio partido</span>
 </div></div>
 
 <section class="heroe"><div class="luz"></div><div class="dentro">
@@ -165,8 +165,8 @@ footer a{color:var(--texto);text-decoration:none}footer a:hover{color:var(--oro)
     <div class="tercio"><div class="tag">Tu carrera</div><div class="cuerpo">
       <h1>Tu carrera <span>empieza aquí</span></h1>
       <p>La carrera entera de un quarterback, del college al Salón de la Fama. Aquí no se simula tu ataque: cada down lo juegas tú.</p>
-      <div class="ctas"><a class="boton primario" href="https://apps.apple.com/app/id6816288775">Descárgalo gratis</a><a class="boton secundario" href="#partido">Míralo jugar</a></div>
-      <small><b class="diez">+10K descargas en iOS</b>iPhone y iPad · Android muy pronto · En español y en inglés · Sin anuncios ni cuenta</small>
+      <div class="ctas"><a class="boton primario" data-tienda href="https://apps.apple.com/app/id6816288775">App Store</a><a class="boton primario" data-tienda href="https://play.google.com/store/apps/details?id=com.gonzoas.gridironlegacy">▶ Google Play</a><a class="boton secundario" href="#partido">Míralo jugar</a></div>
+      <small><b class="diez">+10K descargas en iOS</b>iPhone, iPad y Android · En español y en inglés · Sin anuncios ni cuenta</small>
     </div></div>
   </div>
   <div class="tele"><div class="marco"><span class="vivo">En vivo</span>
@@ -314,7 +314,7 @@ footer a{color:var(--texto);text-decoration:none}footer a:hover{color:var(--oro)
 
 <footer>
   <nav>
-    <a href="https://apps.apple.com/app/id6816288775">App Store</a>
+    <a data-tienda href="https://apps.apple.com/app/id6816288775">App Store</a> · <a data-tienda href="https://play.google.com/store/apps/details?id=com.gonzoas.gridironlegacy">Google Play</a>
     <a href="https://www.instagram.com/pixelfootballapp/">Instagram</a>
     <a href="https://discord.gg/9w96fRmy9">Discord</a>
     <a href="links/">Links</a>
@@ -349,6 +349,16 @@ footer a{color:var(--texto);text-decoration:none}footer a:hover{color:var(--oro)
       b.addEventListener('click',function(){c.scrollBy({left:(c.firstElementChild.offsetWidth+18)*+b.dataset.dir,behavior:'smooth'})});
     });
   });
+})();
+</script>
+<script>
+/* ANDROID YA ESTÁ EN GOOGLE PLAY (2026-11-29). Los botones genéricos de descarga («Descargar»,
+   «Descárgalo gratis», «Empieza tu carrera») llevan a la App Store; en un Android se cambian a
+   Google Play. Los que dicen la tienda por su nombre se quedan como están. */
+(function(){
+  if(!/android/i.test(navigator.userAgent)) return;
+  var a=document.querySelectorAll('a[href^="https://apps.apple.com/app/id6816288775"]');
+  for(var i=0;i<a.length;i++){ if(!a[i].hasAttribute("data-tienda")) a[i].href="https://play.google.com/store/apps/details?id=com.gonzoas.gridironlegacy"; }
 })();
 </script>
 </body>
