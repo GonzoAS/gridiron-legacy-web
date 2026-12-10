@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Pixel Football · A quarterback's career</title>
-<meta name="description" content="Live a quarterback's whole career, from college to the Hall of Fame. Every down you play yourself. Pixel art for iPhone and Android.">
+<meta name="description" content="Live a whole career as a quarterback or a running back, from college to the Hall of Fame. Every down you play yourself. Pixel art for iPhone and Android.">
 <meta name="apple-itunes-app" content="app-id=6816288775">
 <meta property="og:title" content="Pixel Football · A quarterback's career">
 <meta property="og:description" content="Every down is yours to play. From college to the Hall of Fame. Free on the App Store and Google Play.">
@@ -83,6 +83,8 @@ body{overflow-x:hidden;background:var(--bg)}
 .ventana{position:relative;border:2px solid var(--edge);border-radius:12px;overflow:hidden;background:#000;aspect-ratio:2341/1080;transition:transform .2s,border-color .2s}
 .ventana:hover{transform:translateY(-4px);border-color:var(--oro)}
 .ventanas.cuatro .ventana{aspect-ratio:1080/1350}
+/* Las capturas de la 1.17 salieron a 16:9: su ventana no las recorta. */
+.ventanas.hd .ventana{aspect-ratio:16/9}
 .ventana img{width:100%;height:100%;object-fit:cover;display:block}
 .ventana .rot{position:absolute;left:0;right:0;bottom:0;display:grid;grid-template-columns:auto 1fr;font-weight:700;text-transform:uppercase;font-size:13px;letter-spacing:.04em}
 .ventana .rot b{background:var(--oro);color:#1a1405;padding:8px 10px}
@@ -150,13 +152,13 @@ footer a{color:var(--texto);text-decoration:none}footer a:hover{color:var(--oro)
 <header class="bug">
   <a href="./"><img src="../assets/icono.png" alt="">Pixel Football</a>
   <div class="oculta"><span class="rojo">Live</span>1st &amp; 10</div>
-  <div class="oculta">Out now on the App Store · 1.15</div>
+  <div class="oculta">Out now on the App Store · 1.17</div>
   <nav class="idioma" aria-label="Idioma / Language"><a href="../" hreflang="es" lang="es">ES</a><a href="./" class="activo" aria-current="page" hreflang="en" lang="en">EN</a><a href="../pt/" hreflang="pt-BR" lang="pt-BR">PT</a></nav>
   <a class="get" href="https://apps.apple.com/app/id6816288775">Download</a>
 </header>
 <div class="cinta" aria-hidden="true"><div class="corre">
-  <span>Out now on the App Store · version 1.15</span><span>10K+ downloads on iOS</span><span>Out now on Google Play</span><span>New: dilemmas and touch passing</span><span>1st &amp; 10 · every down is yours</span><span>Edit all 32 teams</span><span>College → Draft → Hall of Fame</span><span>Preseason, a five-round draft and the Big Game</span><span>32 teams · 53-man rosters</span><span>100 Game Center achievements</span><span>No ads · no account</span><span>Coming soon: save mid-game</span>
-  <span>Out now on the App Store · version 1.15</span><span>10K+ downloads on iOS</span><span>Out now on Google Play</span><span>New: dilemmas and touch passing</span><span>1st &amp; 10 · every down is yours</span><span>Edit all 32 teams</span><span>College → Draft → Hall of Fame</span><span>Preseason, a five-round draft and the Big Game</span><span>32 teams · 53-man rosters</span><span>100 Game Center achievements</span><span>No ads · no account</span><span>Coming soon: save mid-game</span>
+  <span>Out now on the App Store · version 1.17</span><span>10K+ downloads on iOS</span><span>Out now on Google Play</span><span>New: college, 138 schools</span><span>New: the running back career</span><span>A second league: three downs, 110 yards</span><span>My House: furnish it and expand it</span><span>1st &amp; 10 · every down is yours</span><span>College → Draft → Hall of Fame</span><span>32 teams · 53-man rosters</span><span>100 Game Center achievements</span><span>No ads · no account</span><span>Coming soon: the Mexican league and 1-on-1 challenges</span>
+  <span>Out now on the App Store · version 1.17</span><span>10K+ downloads on iOS</span><span>Out now on Google Play</span><span>New: college, 138 schools</span><span>New: the running back career</span><span>A second league: three downs, 110 yards</span><span>My House: furnish it and expand it</span><span>1st &amp; 10 · every down is yours</span><span>College → Draft → Hall of Fame</span><span>32 teams · 53-man rosters</span><span>100 Game Center achievements</span><span>No ads · no account</span><span>Coming soon: the Mexican league and 1-on-1 challenges</span>
 </div></div>
 
 <section class="heroe"><div class="luz"></div><div class="dentro">
@@ -164,9 +166,9 @@ footer a{color:var(--texto);text-decoration:none}footer a:hover{color:var(--oro)
     <div class="marcador"><div class="leds">Pixel<span class="l2">Football</span></div></div>
     <div class="tercio"><div class="tag">Your career</div><div class="cuerpo">
       <h1>Your career <span>starts here</span></h1>
-      <p>A quarterback's whole career, from college to the Hall of Fame. Your offense is never simulated: you play every down.</p>
+      <p>A whole career as a quarterback or a running back, from college to the Hall of Fame. Your offense is never simulated: you play every down.</p>
       <div class="ctas"><a class="boton primario" data-tienda href="https://apps.apple.com/app/id6816288775">App Store</a><a class="boton primario" data-tienda href="https://play.google.com/store/apps/details?id=com.gonzoas.gridironlegacy">▶ Google Play</a><a class="boton secundario" href="#partido">Watch it play</a></div>
-      <small><b class="diez">10K+ downloads on iOS</b>iPhone, iPad and Android · In English and Spanish · No ads, no account</small>
+      <small><b class="diez">10K+ downloads on iOS</b>iPhone, iPad and Android · In English, Spanish and Portuguese · No ads, no account</small>
     </div></div>
   </div>
   <div class="tele"><div class="marco"><span class="vivo">Live</span>
@@ -183,7 +185,7 @@ footer a{color:var(--texto);text-decoration:none}footer a:hover{color:var(--oro)
     <div class="ventana aparece"><img src="../assets/pantallas/en/pov.jpg" alt="The POV camera" loading="lazy"><div class="rot"><b>POV</b><span>Play from inside the helmet</span></div></div>
     <div class="ventana aparece"><img src="../assets/pantallas/en/sack.jpg" alt="The sack" loading="lazy"><div class="rot"><b>Sack</b><span>One touch and it's over</span></div></div>
   </div>
-  <div class="stats aparece"><div><b>10K+</b><span>iOS downloads</span></div><div><b>32</b><span>Clubs</span></div><div><b>18</b><span>Weeks</span></div><div><b>53</b><span>Per roster</span></div><div><b>100</b><span>Achievements</span></div><div><b>0</b><span>Ads</span></div></div>
+  <div class="stats aparece"><div><b>10K+</b><span>iOS downloads</span></div><div><b>32</b><span>Clubs</span></div><div><b>138</b><span>Schools</span></div><div><b>53</b><span>Per roster</span></div><div><b>100</b><span>Achievements</span></div><div><b>0</b><span>Ads</span></div></div>
 </section>
 
 <section class="secc">
@@ -227,10 +229,37 @@ footer a{color:var(--texto);text-decoration:none}footer a:hover{color:var(--oro)
 </section>
 
 <section class="secc">
+  <span class="etq aparece">Version 1.17</span>
+  <h2 class="titulo aparece">From college<span>to your house</span></h2>
+  <p class="sub aparece">Four college years across 138 schools, a new running back career, a second league with three downs and a 110-yard field, and a house to furnish.</p>
+  <div class="ventanas hd">
+    <div class="ventana aparece"><img src="../assets/pantallas/en/college.jpg" alt="The college hub" loading="lazy"><div class="rot"><b>College</b><span>Four years, 138 schools</span></div></div>
+    <div class="ventana aparece"><img src="../assets/pantallas/en/corredor.jpg" alt="The running back career" loading="lazy"><div class="rot"><b>Running back</b><span>Run, catch and protect</span></div></div>
+    <div class="ventana aparece"><img src="../assets/pantallas/en/casa.jpg" alt="My House" loading="lazy"><div class="rot"><b>My House</b><span>Furnish it and expand it</span></div></div>
+  </div>
+</section>
+
+<section class="secc">
   <span class="etq aparece">What's new</span>
   <h2 class="titulo aparece">The game<span>keeps growing</span></h2>
   <div class="nuevo">
-    <div class="tanda aparece"><h3><span class="etq">Out now</span>1.15 · Dilemmas</h3><ul>
+    <div class="tanda aparece"><h3><span class="etq">Out now</span>1.17 · College</h3><ul>
+      <li><b>The college career</b><span>Up to four seasons across 138 schools, or straight to the combine.</span></li>
+      <li><b>The running back career</b><span>Create a running back: run, catch and protect your passer.</span></li>
+      <li><b>A second league</b><span>Three downs, a 110-yard field and twelve a side. And you can switch leagues.</span></li>
+      <li><b>Start in one tap</b><span>Pick position and league, build your player and choose: college, playoffs or combine.</span></li>
+      <li><b>My House</b><span>Walk around your house, buy furniture, arrange it and expand it.</span></li>
+      <li><b>Scrimmage</b><span>Unlimited practice from the locker room, without using up the week.</span></li>
+    </ul></div>
+    <div class="tanda aparece"><h3><span class="etq">1.16</span>Celebrations</h3><ul>
+      <li><b>Your celebrations</b><span>Build your rotation of three, for two players too.</span></li>
+      <li><b>Save mid-game</b><span>Pick up right where you left off.</span></li>
+      <li><b>A smoother game</b><span>Starts without hitches and runs lighter.</span></li>
+      <li><b>The defense disguises</b><span>The rival hides its front before the snap.</span></li>
+      <li><b>Two-tap kicking</b><span>HUT! freezes the power and another tap kicks.</span></li>
+      <li><b>In Portuguese</b><span>The whole game in Brazilian Portuguese.</span></li>
+    </ul></div>
+    <div class="tanda aparece"><h3><span class="etq">1.15</span>Dilemmas</h3><ul>
       <li><b>Dilemmas and interviews</b><span>Your answers pay off weeks later.</span></li>
       <li><b>Touch passing</b><span>TAP: the ball goes to the route. TAP PRO: you are in charge. With an Academy tutorial.</span></li>
       <li><b>A leather ball</b><span>Catches go into the receiver's hands.</span></li>
@@ -270,13 +299,13 @@ footer a{color:var(--texto);text-decoration:none}footer a:hover{color:var(--oro)
       <li><b>Infernal</b><span>The fifth difficulty level. After Legend, there's only this.</span></li>
       <li><b>Pick your team</b><span>Before the draft: leave it to chance or trade into your team. The club that moves up for you makes you a starter.</span></li>
     </ul></div>
-    <div class="tanda viene aparece"><h3><span class="etq">Coming soon</span>1.16 · Celebrations</h3><ul>
-      <li><b>Your celebrations</b><span>Build your rotation of three, for two players too.</span></li>
-      <li><b>Save mid-game</b><span>Pick up right where you left off.</span></li>
-      <li><b>A smoother game</b><span>Starts without hitches and runs lighter.</span></li>
-      <li><b>The defense disguises</b><span>The rival hides its front before the snap.</span></li>
-      <li><b>Two-tap kicking</b><span>HUT! freezes the power and another tap kicks.</span></li>
-      <li><b>In Portuguese</b><span>The whole game in Brazilian Portuguese.</span></li>
+    <div class="tanda viene aparece"><h3><span class="etq">Coming soon</span>1.18 · More leagues, more positions</h3><ul>
+      <li><b>The Mexican league</b><span>Ten clubs, nine games and a six-team playoff.</span></li>
+      <li><b>Receiver and tight end</b><span>Two more positions for your career: run the route, catch and block.</span></li>
+      <li><b>1-on-1 challenge</b><span>Three drives against the defense of a friend's club, with a challenge code.</span></li>
+      <li><b>Any number you want</b><span>From 1 to 99, whatever position you play.</span></li>
+      <li><b>Cleats, sleeves and gloves</b><span>Dress your player from the locker.</span></li>
+      <li><b>Infernal thinks</b><span>It reads your eyes, learns your routes and adjusts.</span></li>
     </ul></div>
   </div>
 </section>
@@ -320,6 +349,7 @@ footer a{color:var(--texto);text-decoration:none}footer a:hover{color:var(--oro)
     <a href="links/">Links</a>
     <a href="support">Support</a>
     <a href="privacy">Privacy</a>
+    <a href="terms">Terms</a>
   </nav>
   Teams, players and colleges are fictional.
 </footer>

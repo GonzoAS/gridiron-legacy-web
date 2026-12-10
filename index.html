@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Pixel Football · La carrera de un quarterback</title>
-<meta name="description" content="Vive la carrera entera de un quarterback, del college al Salón de la Fama. Cada down tuyo se juega. Pixel art para iPhone y Android.">
+<meta name="description" content="Vive la carrera entera de un quarterback o de un corredor, del college al Salón de la Fama. Cada down tuyo se juega. Pixel art para iPhone y Android.">
 <meta name="apple-itunes-app" content="app-id=6816288775">
 <meta property="og:title" content="Pixel Football · La carrera de un quarterback">
 <meta property="og:description" content="Cada down tuyo se juega. Del college al Salón de la Fama. Gratis en la App Store y Google Play.">
@@ -83,6 +83,8 @@ body{overflow-x:hidden;background:var(--bg)}
 .ventana{position:relative;border:2px solid var(--edge);border-radius:12px;overflow:hidden;background:#000;aspect-ratio:2341/1080;transition:transform .2s,border-color .2s}
 .ventana:hover{transform:translateY(-4px);border-color:var(--oro)}
 .ventanas.cuatro .ventana{aspect-ratio:1080/1350}
+/* Las capturas de la 1.17 salieron a 16:9: su ventana no las recorta. */
+.ventanas.hd .ventana{aspect-ratio:16/9}
 .ventana img{width:100%;height:100%;object-fit:cover;display:block}
 .ventana .rot{position:absolute;left:0;right:0;bottom:0;display:grid;grid-template-columns:auto 1fr;font-weight:700;text-transform:uppercase;font-size:13px;letter-spacing:.04em}
 .ventana .rot b{background:var(--oro);color:#1a1405;padding:8px 10px}
@@ -150,13 +152,13 @@ footer a{color:var(--texto);text-decoration:none}footer a:hover{color:var(--oro)
 <header class="bug">
   <a href="./"><img src="assets/icono.png" alt="">Pixel Football</a>
   <div class="oculta"><span class="rojo">En vivo</span>1ro y 10</div>
-  <div class="oculta">Ya en la App Store · 1.15</div>
+  <div class="oculta">Ya en la App Store · 1.17</div>
   <nav class="idioma" aria-label="Idioma / Language"><a href="./" class="activo" aria-current="page" hreflang="es" lang="es">ES</a><a href="en/" hreflang="en" lang="en">EN</a><a href="pt/" hreflang="pt-BR" lang="pt-BR">PT</a></nav>
   <a class="get" href="https://apps.apple.com/app/id6816288775">Descargar</a>
 </header>
 <div class="cinta" aria-hidden="true"><div class="corre">
-  <span>Ya en la App Store · versión 1.15</span><span>+10K descargas en iOS</span><span>Ya en Google Play</span><span>Nuevo: dilemas y pase por toque</span><span>1ro y 10 · cada down es tuyo</span><span>Edita los 32 equipos</span><span>College → Draft → Salón de la Fama</span><span>Pretemporada, draft de cinco rondas y Gran Partido</span><span>32 equipos · 53 por roster</span><span>100 logros de Game Center</span><span>Sin anuncios · sin cuenta</span><span>Muy pronto: guardar a medio partido</span>
-  <span>Ya en la App Store · versión 1.15</span><span>+10K descargas en iOS</span><span>Ya en Google Play</span><span>Nuevo: dilemas y pase por toque</span><span>1ro y 10 · cada down es tuyo</span><span>Edita los 32 equipos</span><span>College → Draft → Salón de la Fama</span><span>Pretemporada, draft de cinco rondas y Gran Partido</span><span>32 equipos · 53 por roster</span><span>100 logros de Game Center</span><span>Sin anuncios · sin cuenta</span><span>Muy pronto: guardar a medio partido</span>
+  <span>Ya en la App Store · versión 1.17</span><span>+10K descargas en iOS</span><span>Ya en Google Play</span><span>Nuevo: el college, 138 escuelas</span><span>Nuevo: la carrera de corredor</span><span>Una segunda liga: tres downs y 110 yardas</span><span>Mi Casa: amuéblala y amplíala</span><span>1ro y 10 · cada down es tuyo</span><span>College → Draft → Salón de la Fama</span><span>32 equipos · 53 por roster</span><span>100 logros de Game Center</span><span>Sin anuncios · sin cuenta</span><span>Muy pronto: la liga mexicana y el reto 1 contra 1</span>
+  <span>Ya en la App Store · versión 1.17</span><span>+10K descargas en iOS</span><span>Ya en Google Play</span><span>Nuevo: el college, 138 escuelas</span><span>Nuevo: la carrera de corredor</span><span>Una segunda liga: tres downs y 110 yardas</span><span>Mi Casa: amuéblala y amplíala</span><span>1ro y 10 · cada down es tuyo</span><span>College → Draft → Salón de la Fama</span><span>32 equipos · 53 por roster</span><span>100 logros de Game Center</span><span>Sin anuncios · sin cuenta</span><span>Muy pronto: la liga mexicana y el reto 1 contra 1</span>
 </div></div>
 
 <section class="heroe"><div class="luz"></div><div class="dentro">
@@ -164,9 +166,9 @@ footer a{color:var(--texto);text-decoration:none}footer a:hover{color:var(--oro)
     <div class="marcador"><div class="leds">Pixel<span class="l2">Football</span></div></div>
     <div class="tercio"><div class="tag">Tu carrera</div><div class="cuerpo">
       <h1>Tu carrera <span>empieza aquí</span></h1>
-      <p>La carrera entera de un quarterback, del college al Salón de la Fama. Aquí no se simula tu ataque: cada down lo juegas tú.</p>
+      <p>La carrera entera de un quarterback o de un corredor, del college al Salón de la Fama. Aquí no se simula tu ataque: cada down lo juegas tú.</p>
       <div class="ctas"><a class="boton primario" data-tienda href="https://apps.apple.com/app/id6816288775">App Store</a><a class="boton primario" data-tienda href="https://play.google.com/store/apps/details?id=com.gonzoas.gridironlegacy">▶ Google Play</a><a class="boton secundario" href="#partido">Míralo jugar</a></div>
-      <small><b class="diez">+10K descargas en iOS</b>iPhone, iPad y Android · En español y en inglés · Sin anuncios ni cuenta</small>
+      <small><b class="diez">+10K descargas en iOS</b>iPhone, iPad y Android · En español, inglés y portugués · Sin anuncios ni cuenta</small>
     </div></div>
   </div>
   <div class="tele"><div class="marco"><span class="vivo">En vivo</span>
@@ -183,7 +185,7 @@ footer a{color:var(--texto);text-decoration:none}footer a:hover{color:var(--oro)
     <div class="ventana aparece"><img src="assets/pantallas/es/pov.jpg" alt="La cámara POV" loading="lazy"><div class="rot"><b>POV</b><span>Juega desde el casco</span></div></div>
     <div class="ventana aparece"><img src="assets/pantallas/es/sack.jpg" alt="El sack" loading="lazy"><div class="rot"><b>Sack</b><span>Si te tocan, se acabó</span></div></div>
   </div>
-  <div class="stats aparece"><div><b>+10K</b><span>Descargas en iOS</span></div><div><b>32</b><span>Clubes</span></div><div><b>18</b><span>Semanas</span></div><div><b>53</b><span>Por roster</span></div><div><b>100</b><span>Logros</span></div><div><b>0</b><span>Anuncios</span></div></div>
+  <div class="stats aparece"><div><b>+10K</b><span>Descargas en iOS</span></div><div><b>32</b><span>Clubes</span></div><div><b>138</b><span>Escuelas</span></div><div><b>53</b><span>Por roster</span></div><div><b>100</b><span>Logros</span></div><div><b>0</b><span>Anuncios</span></div></div>
 </section>
 
 <section class="secc">
@@ -227,10 +229,37 @@ footer a{color:var(--texto);text-decoration:none}footer a:hover{color:var(--oro)
 </section>
 
 <section class="secc">
+  <span class="etq aparece">Versión 1.17</span>
+  <h2 class="titulo aparece">Del college<span>a tu casa</span></h2>
+  <p class="sub aparece">Cuatro años de universidad en 138 escuelas, una carrera nueva de corredor, una segunda liga con tres downs y campo de 110 yardas, y una casa para amueblar.</p>
+  <div class="ventanas hd">
+    <div class="ventana aparece"><img src="assets/pantallas/es/college.jpg" alt="El hub del college" loading="lazy"><div class="rot"><b>College</b><span>Cuatro años, 138 escuelas</span></div></div>
+    <div class="ventana aparece"><img src="assets/pantallas/es/corredor.jpg" alt="La carrera de corredor" loading="lazy"><div class="rot"><b>Corredor</b><span>Corres, atrapas y proteges</span></div></div>
+    <div class="ventana aparece"><img src="assets/pantallas/es/casa.jpg" alt="Mi Casa" loading="lazy"><div class="rot"><b>Mi Casa</b><span>Amuéblala y amplíala</span></div></div>
+  </div>
+</section>
+
+<section class="secc">
   <span class="etq aparece">Lo nuevo</span>
   <h2 class="titulo aparece">El juego<span>no deja de crecer</span></h2>
   <div class="nuevo">
-    <div class="tanda aparece"><h3><span class="etq">Ya disponible</span>1.15 · Dilemas</h3><ul>
+    <div class="tanda aparece"><h3><span class="etq">Ya disponible</span>1.17 · El college</h3><ul>
+      <li><b>La carrera de college</b><span>Hasta cuatro temporadas en 138 escuelas, o directo al combine.</span></li>
+      <li><b>La carrera de corredor</b><span>Crea un running back: corres, atrapas y proteges a tu pasador.</span></li>
+      <li><b>Una segunda liga</b><span>Tres downs, campo de 110 yardas y doce por bando. Y puedes saltar de liga.</span></li>
+      <li><b>Empiezas en un toque</b><span>Eliges puesto y liga, haces a tu jugador y decides: college, playoffs o combine.</span></li>
+      <li><b>Mi Casa</b><span>Camina por tu casa, cómprale muebles, acomódalos y amplíala.</span></li>
+      <li><b>El scrimmage</b><span>Práctica ilimitada desde el vestidor, sin gastar la semana.</span></li>
+    </ul></div>
+    <div class="tanda aparece"><h3><span class="etq">1.16</span>Tus festejos</h3><ul>
+      <li><b>Tus festejos</b><span>Arma tu rotación de tres, también de a dos.</span></li>
+      <li><b>Guardar a medio partido</b><span>Sigues justo donde lo dejaste.</span></li>
+      <li><b>Un partido más fluido</b><span>Arranca sin tirones y corre más suave.</span></li>
+      <li><b>La defensa finta</b><span>El rival disfraza su frente antes del snap.</span></li>
+      <li><b>La patada a dos toques</b><span>El ¡HUT! congela la potencia y otro toque patea.</span></li>
+      <li><b>En portugués</b><span>El juego entero en portugués de Brasil.</span></li>
+    </ul></div>
+    <div class="tanda aparece"><h3><span class="etq">1.15</span>Dilemas</h3><ul>
       <li><b>Dilemas y entrevistas</b><span>Lo que respondes se cobra semanas después.</span></li>
       <li><b>El pase por toque</b><span>TAP: el balón va a la ruta. TAP PRO: tú mandas. Con tutorial en la Academia.</span></li>
       <li><b>Balón de cuero</b><span>La atrapada va a las manos del receptor.</span></li>
@@ -270,13 +299,13 @@ footer a{color:var(--texto);text-decoration:none}footer a:hover{color:var(--oro)
       <li><b>Infernal</b><span>El quinto nivel de dificultad. Después de Leyenda, sólo esto.</span></li>
       <li><b>Elige tu club</b><span>Antes del draft: al azar o tu club por trade. El que sube por ti te hace titular.</span></li>
     </ul></div>
-    <div class="tanda viene aparece"><h3><span class="etq">Muy pronto</span>1.16 · Tus festejos</h3><ul>
-      <li><b>Tus festejos</b><span>Arma tu rotación de tres, también de a dos.</span></li>
-      <li><b>Guardar a medio partido</b><span>Sigues justo donde lo dejaste.</span></li>
-      <li><b>Un partido más fluido</b><span>Arranca sin tirones y corre más suave.</span></li>
-      <li><b>La defensa finta</b><span>El rival disfraza su frente antes del snap.</span></li>
-      <li><b>La patada a dos toques</b><span>El ¡HUT! congela la potencia y otro toque patea.</span></li>
-      <li><b>En portugués</b><span>El juego entero en portugués de Brasil.</span></li>
+    <div class="tanda viene aparece"><h3><span class="etq">Muy pronto</span>1.18 · Más ligas, más puestos</h3><ul>
+      <li><b>La liga mexicana</b><span>Diez clubes, nueve partidos y playoffs de seis.</span></li>
+      <li><b>Receptor y ala cerrada</b><span>Dos puestos más para tu carrera: corres la ruta, atrapas y bloqueas.</span></li>
+      <li><b>Reto 1 contra 1</b><span>Tres series contra la defensa del club de un amigo, con un código de reto.</span></li>
+      <li><b>Tu número, el que quieras</b><span>Del 1 al 99, juegues de lo que juegues.</span></li>
+      <li><b>Botas, mangas y guantes</b><span>Viste a tu jugador desde el casillero.</span></li>
+      <li><b>Infernal piensa</b><span>Te lee los ojos, se aprende tus rutas y se ajusta.</span></li>
     </ul></div>
   </div>
 </section>
@@ -320,6 +349,7 @@ footer a{color:var(--texto);text-decoration:none}footer a:hover{color:var(--oro)
     <a href="links/">Links</a>
     <a href="soporte">Soporte</a>
     <a href="privacidad">Privacidad</a>
+    <a href="terminos">Términos</a>
   </nav>
   Equipos, jugadores y universidades son ficticios.
 </footer>
