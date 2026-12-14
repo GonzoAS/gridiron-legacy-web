@@ -5,7 +5,7 @@ lang: en
 
 # Terms of use · Pixel Football
 
-_Last updated: December 10, 2026._
+_Last updated: December 14, 2026._
 
 Pixel Football is a game for iPhone and Android made by Gonzalo Álvarez. By
 installing or playing it you accept these terms. See also the
@@ -22,11 +22,12 @@ installing or playing it you accept these terms. See also the
   that store's terms; refunds are requested there.
 - **Content you import.** The game lets you import your own file (a "data
   pack") with names, abbreviations, colours, rosters and logos, and edit them
-  by hand. You choose and supply that content. We do not create, review or
-  distribute it, and the game ships no packs. It stays on your phone; the text you edit travels in your private
+  by hand. Importing is free. You choose and supply that content. We do not create, review or
+  distribute it, and the game does not ship, host or link to third-party packs. It stays on your phone; the text you edit travels in your private
   cloud copy, tied to a random key and not to your name; logos never leave your
   phone.
-- **Your statement.** By importing, you state that you have the right to use
+- **Your statement.** Before importing, you are asked to confirm that you have
+  the right to use the content. By confirming, you state that you have the right to use
   the content: that you own it or have permission to use it —including third-party names, trademarks, logos
   and images— and that you use it for yourself, not commercially. **You are
   responsible for what you import.** If a third party makes a claim against us
