@@ -15,7 +15,7 @@ App Store) y volver a correr. La carpeta empieza con «_» para que Jekyll no la
 from pathlib import Path
 
 AQUI = Path(__file__).resolve().parent.parent
-BASE = "https://gonzoas.github.io/gridiron-legacy-web/restaurant/"
+BASE = "https://pixelfootballapp.com/restaurant/"
 EN_TIENDA = True
 APP_STORE = "https://apps.apple.com/app/id6837590282"
 TESTFLIGHT = "https://testflight.apple.com/join/qAFP9WFC"
@@ -277,7 +277,7 @@ def pagina(t):
 </section>
 
 <footer>
- <nav>{pie}<a href="https://gonzoas.github.io/gridiron-legacy-web/{pf_liga}">{pf}</a></nav>
+ <nav>{pie}<a href="https://pixelfootballapp.com/{pf_liga}">{pf}</a></nav>
  {pie_txt}
 </footer>
 <script>
