@@ -161,20 +161,35 @@ footer a{color:var(--texto);text-decoration:none}footer a:hover{color:var(--oro)
 .redes-grandes a.discord{background:#5865f2}.redes-grandes a.insta{background:linear-gradient(90deg,#833ab4,#e1306c,#fcaf45)}
 @media(max-width:480px){.bug .redes a{width:38px}.bug .redes svg{width:20px;height:auto}.bug .idioma a{padding:0 9px}.bug .get{padding:0 12px}.bug>a:first-child{padding:0 10px}.redes-grandes a{min-width:0;flex:1 1 100%}}
 @media(max-width:360px){.bug .redes{display:none}.bug .redes~.get{margin-left:auto}}
+
+/* 2026-12-22: las capturas de hoy (apaisadas) y las reseñas */
+.carril.ancho figure{flex:0 0 min(86vw,760px)}
+.carril.ancho img{aspect-ratio:2796/1290}
+.resenas{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:40px}
+.resena{background:var(--panel);border:2px solid var(--edge);border-radius:12px;padding:20px 22px;display:flex;flex-direction:column;gap:10px}
+.resena .estrellas{color:var(--oro);letter-spacing:.18em;font-size:18px;line-height:1}
+.resena b{text-transform:uppercase;letter-spacing:.04em;font-size:15px}
+.resena p{color:var(--texto);font-size:16px;margin:0}
+.resena span{margin-top:auto;color:var(--dim);font-size:13px;text-transform:uppercase;letter-spacing:.06em}
+.nota{display:flex;align-items:baseline;gap:14px;margin-top:18px}
+.nota b{font-size:56px;line-height:1;color:var(--oro)}
+.nota span{color:var(--dim);text-transform:uppercase;letter-spacing:.06em;font-size:13px}
+@media(max-width:900px){.resenas{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.resenas{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
 <header class="bug">
   <a href="./"><img src="../assets/icono.png" alt="">Pixel Football</a>
   <div class="oculta"><span class="rojo">Live</span>1st &amp; 10</div>
-  <div class="oculta">Out now on the App Store · 1.19</div>
+  <div class="oculta">Out now on the App Store · 1.20</div>
   <nav class="idioma" aria-label="Idioma / Language"><a href="../" hreflang="es" lang="es">ES</a><a href="./" class="activo" aria-current="page" hreflang="en" lang="en">EN</a><a href="../pt/" hreflang="pt-BR" lang="pt-BR">PT</a></nav>
   <nav class="redes" aria-label="Social"><a class="discord" href="https://discord.gg/kRYYd8ersp" aria-label="Discord"><svg viewBox="0 0 13 10" width="26" height="20" fill="#f4f1e8" shape-rendering="crispEdges" aria-hidden="true"><rect x="2" y="0" width="1" height="1"/><rect x="3" y="0" width="1" height="1"/><rect x="9" y="0" width="1" height="1"/><rect x="10" y="0" width="1" height="1"/><rect x="1" y="1" width="1" height="1"/><rect x="2" y="1" width="1" height="1"/><rect x="3" y="1" width="1" height="1"/><rect x="4" y="1" width="1" height="1"/><rect x="5" y="1" width="1" height="1"/><rect x="6" y="1" width="1" height="1"/><rect x="7" y="1" width="1" height="1"/><rect x="8" y="1" width="1" height="1"/><rect x="9" y="1" width="1" height="1"/><rect x="10" y="1" width="1" height="1"/><rect x="11" y="1" width="1" height="1"/><rect x="0" y="2" width="1" height="1"/><rect x="1" y="2" width="1" height="1"/><rect x="2" y="2" width="1" height="1"/><rect x="3" y="2" width="1" height="1"/><rect x="4" y="2" width="1" height="1"/><rect x="5" y="2" width="1" height="1"/><rect x="6" y="2" width="1" height="1"/><rect x="7" y="2" width="1" height="1"/><rect x="8" y="2" width="1" height="1"/><rect x="9" y="2" width="1" height="1"/><rect x="10" y="2" width="1" height="1"/><rect x="11" y="2" width="1" height="1"/><rect x="12" y="2" width="1" height="1"/><rect x="0" y="3" width="1" height="1"/><rect x="1" y="3" width="1" height="1"/><rect x="2" y="3" width="1" height="1"/><rect x="3" y="3" width="1" height="1"/><rect x="4" y="3" width="1" height="1"/><rect x="5" y="3" width="1" height="1"/><rect x="6" y="3" width="1" height="1"/><rect x="7" y="3" width="1" height="1"/><rect x="8" y="3" width="1" height="1"/><rect x="9" y="3" width="1" height="1"/><rect x="10" y="3" width="1" height="1"/><rect x="11" y="3" width="1" height="1"/><rect x="12" y="3" width="1" height="1"/><rect x="0" y="4" width="1" height="1"/><rect x="1" y="4" width="1" height="1"/><rect x="2" y="4" width="1" height="1"/><rect x="5" y="4" width="1" height="1"/><rect x="6" y="4" width="1" height="1"/><rect x="7" y="4" width="1" height="1"/><rect x="10" y="4" width="1" height="1"/><rect x="11" y="4" width="1" height="1"/><rect x="12" y="4" width="1" height="1"/><rect x="0" y="5" width="1" height="1"/><rect x="1" y="5" width="1" height="1"/><rect x="2" y="5" width="1" height="1"/><rect x="5" y="5" width="1" height="1"/><rect x="6" y="5" width="1" height="1"/><rect x="7" y="5" width="1" height="1"/><rect x="10" y="5" width="1" height="1"/><rect x="11" y="5" width="1" height="1"/><rect x="12" y="5" width="1" height="1"/><rect x="0" y="6" width="1" height="1"/><rect x="1" y="6" width="1" height="1"/><rect x="2" y="6" width="1" height="1"/><rect x="3" y="6" width="1" height="1"/><rect x="4" y="6" width="1" height="1"/><rect x="5" y="6" width="1" height="1"/><rect x="6" y="6" width="1" height="1"/><rect x="7" y="6" width="1" height="1"/><rect x="8" y="6" width="1" height="1"/><rect x="9" y="6" width="1" height="1"/><rect x="10" y="6" width="1" height="1"/><rect x="11" y="6" width="1" height="1"/><rect x="12" y="6" width="1" height="1"/><rect x="0" y="7" width="1" height="1"/><rect x="1" y="7" width="1" height="1"/><rect x="2" y="7" width="1" height="1"/><rect x="3" y="7" width="1" height="1"/><rect x="4" y="7" width="1" height="1"/><rect x="5" y="7" width="1" height="1"/><rect x="6" y="7" width="1" height="1"/><rect x="7" y="7" width="1" height="1"/><rect x="8" y="7" width="1" height="1"/><rect x="9" y="7" width="1" height="1"/><rect x="10" y="7" width="1" height="1"/><rect x="11" y="7" width="1" height="1"/><rect x="12" y="7" width="1" height="1"/><rect x="1" y="8" width="1" height="1"/><rect x="2" y="8" width="1" height="1"/><rect x="3" y="8" width="1" height="1"/><rect x="4" y="8" width="1" height="1"/><rect x="8" y="8" width="1" height="1"/><rect x="9" y="8" width="1" height="1"/><rect x="10" y="8" width="1" height="1"/><rect x="11" y="8" width="1" height="1"/><rect x="2" y="9" width="1" height="1"/><rect x="3" y="9" width="1" height="1"/><rect x="9" y="9" width="1" height="1"/><rect x="10" y="9" width="1" height="1"/></svg></a><a class="insta" href="https://www.instagram.com/pixelfootballapp/" aria-label="Instagram"><svg viewBox="0 0 11 11" width="22" height="22" fill="#f4f1e8" shape-rendering="crispEdges" aria-hidden="true"><rect x="1" y="0" width="1" height="1"/><rect x="2" y="0" width="1" height="1"/><rect x="3" y="0" width="1" height="1"/><rect x="4" y="0" width="1" height="1"/><rect x="5" y="0" width="1" height="1"/><rect x="6" y="0" width="1" height="1"/><rect x="7" y="0" width="1" height="1"/><rect x="8" y="0" width="1" height="1"/><rect x="9" y="0" width="1" height="1"/><rect x="0" y="1" width="1" height="1"/><rect x="1" y="1" width="1" height="1"/><rect x="9" y="1" width="1" height="1"/><rect x="10" y="1" width="1" height="1"/><rect x="0" y="2" width="1" height="1"/><rect x="8" y="2" width="1" height="1"/><rect x="10" y="2" width="1" height="1"/><rect x="0" y="3" width="1" height="1"/><rect x="4" y="3" width="1" height="1"/><rect x="5" y="3" width="1" height="1"/><rect x="6" y="3" width="1" height="1"/><rect x="10" y="3" width="1" height="1"/><rect x="0" y="4" width="1" height="1"/><rect x="3" y="4" width="1" height="1"/><rect x="7" y="4" width="1" height="1"/><rect x="10" y="4" width="1" height="1"/><rect x="0" y="5" width="1" height="1"/><rect x="3" y="5" width="1" height="1"/><rect x="7" y="5" width="1" height="1"/><rect x="10" y="5" width="1" height="1"/><rect x="0" y="6" width="1" height="1"/><rect x="3" y="6" width="1" height="1"/><rect x="7" y="6" width="1" height="1"/><rect x="10" y="6" width="1" height="1"/><rect x="0" y="7" width="1" height="1"/><rect x="4" y="7" width="1" height="1"/><rect x="5" y="7" width="1" height="1"/><rect x="6" y="7" width="1" height="1"/><rect x="10" y="7" width="1" height="1"/><rect x="0" y="8" width="1" height="1"/><rect x="10" y="8" width="1" height="1"/><rect x="0" y="9" width="1" height="1"/><rect x="1" y="9" width="1" height="1"/><rect x="9" y="9" width="1" height="1"/><rect x="10" y="9" width="1" height="1"/><rect x="1" y="10" width="1" height="1"/><rect x="2" y="10" width="1" height="1"/><rect x="3" y="10" width="1" height="1"/><rect x="4" y="10" width="1" height="1"/><rect x="5" y="10" width="1" height="1"/><rect x="6" y="10" width="1" height="1"/><rect x="7" y="10" width="1" height="1"/><rect x="8" y="10" width="1" height="1"/><rect x="9" y="10" width="1" height="1"/></svg></a></nav>
   <a class="get" href="https://apps.apple.com/app/id6816288775">Download</a>
 </header>
 <div class="cinta" aria-hidden="true"><div class="corre">
-  <span>Out now on the App Store · version 1.19</span><span>20K+ downloads</span><span>Out now on Google Play</span><span>New: the head coach career</span><span>New: from college to the pro sidelines</span><span>Four positions: QB, RB, WR and TE</span><span>Four leagues: pro, college, Canadian and Mexican</span><span>College: 138 schools</span><span>Versus, 1 on 1</span><span>My House: furnish it and expand it</span><span>1st and 10 · every down is yours</span><span>College → Draft → Hall of Fame</span><span>32 teams · 53-man rosters</span><span>100 Game Center achievements</span><span>No ads · no account</span><span>Coming soon: the city</span><span>Coming soon: night stadiums</span>
-  <span>Out now on the App Store · version 1.19</span><span>20K+ downloads</span><span>Out now on Google Play</span><span>New: the head coach career</span><span>New: from college to the pro sidelines</span><span>Four positions: QB, RB, WR and TE</span><span>Four leagues: pro, college, Canadian and Mexican</span><span>College: 138 schools</span><span>Versus, 1 on 1</span><span>My House: furnish it and expand it</span><span>1st and 10 · every down is yours</span><span>College → Draft → Hall of Fame</span><span>32 teams · 53-man rosters</span><span>100 Game Center achievements</span><span>No ads · no account</span><span>Coming soon: the city</span><span>Coming soon: night stadiums</span>
+  <span>Out now on the App Store · version 1.20</span><span>27K+ downloads</span><span>★ 4.7 on the App Store</span><span>Out now on Google Play</span><span>New: the city</span><span>New: night stadiums</span><span>New: career stories</span><span>The head coach career</span><span>Out now on Google Play</span><span>Four positions: QB, RB, WR and TE</span><span>Four leagues: pro, college, Canadian and Mexican</span><span>College: 138 schools</span><span>Versus, 1 on 1</span><span>My House: furnish it and expand it</span><span>1st and 10 · every down is yours</span><span>College → Draft → Hall of Fame</span><span>32 teams · 53-man rosters</span><span>No ads · no account</span>
+  <span>Out now on the App Store · version 1.20</span><span>27K+ downloads</span><span>★ 4.7 on the App Store</span><span>Out now on Google Play</span><span>New: the city</span><span>New: night stadiums</span><span>New: career stories</span><span>The head coach career</span><span>Out now on Google Play</span><span>Four positions: QB, RB, WR and TE</span><span>Four leagues: pro, college, Canadian and Mexican</span><span>College: 138 schools</span><span>Versus, 1 on 1</span><span>My House: furnish it and expand it</span><span>1st and 10 · every down is yours</span><span>College → Draft → Hall of Fame</span><span>32 teams · 53-man rosters</span><span>No ads · no account</span>
 </div></div>
 
 <section class="heroe"><div class="luz"></div><div class="dentro">
@@ -184,11 +199,11 @@ footer a{color:var(--texto);text-decoration:none}footer a:hover{color:var(--oro)
       <h1>Your career <span>starts here</span></h1>
       <p>A whole career as a quarterback, running back, wide receiver or tight end, from college to the Hall of Fame. Your offense is never simulated: you play every down.</p>
       <div class="ctas"><a class="boton primario" data-tienda href="https://apps.apple.com/app/id6816288775">App Store</a><a class="boton primario" data-tienda href="https://play.google.com/store/apps/details?id=com.gonzoas.gridironlegacy">▶ Google Play</a><a class="boton secundario" href="#partido">Watch it play</a></div>
-      <small><b class="diez">20K+ downloads · 4 leagues</b>iPhone, iPad and Android · In English, Spanish and Portuguese · No ads, no account</small>
+      <small><b class="diez">27K+ downloads · ★ 4.7 on the App Store</b>iPhone, iPad and Android · In English, Spanish and Portuguese · No ads, no account</small>
     </div></div>
   </div>
-  <div class="tele"><div class="marco"><span class="vivo">Live</span>
-    <video autoplay muted loop playsinline preload="metadata" poster="../assets/juego_poster.jpg"><source src="../assets/juego.mp4" type="video/mp4"></video>
+  <div class="tele"><div class="marco"><span class="vivo">From the air</span>
+    <video autoplay muted loop playsinline preload="metadata" poster="../assets/aereo_poster.jpg"><source src="../assets/aereo.mp4" type="video/mp4"></video>
   </div></div>
 </div><a class="flecha" href="#partido" aria-label="Scroll down">▼</a></section>
 
@@ -201,7 +216,7 @@ footer a{color:var(--texto);text-decoration:none}footer a:hover{color:var(--oro)
     <div class="ventana aparece"><img src="../assets/pantallas/en/pov.jpg" alt="The POV camera" loading="lazy"><div class="rot"><b>POV</b><span>Play from inside the helmet</span></div></div>
     <div class="ventana aparece"><img src="../assets/pantallas/en/sack.jpg" alt="The sack" loading="lazy"><div class="rot"><b>Sack</b><span>One touch and it's over</span></div></div>
   </div>
-  <div class="stats aparece"><div><b>20K+</b><span>Downloads</span></div><div><b>4</b><span>Leagues</span></div><div><b>32</b><span>Clubs</span></div><div><b>138</b><span>Schools</span></div><div><b>100</b><span>Achievements</span></div><div><b>0</b><span>Ads</span></div></div>
+  <div class="stats aparece"><div><b>27K+</b><span>Downloads</span></div><div><b>4.7★</b><span>App Store</span></div><div><b>4</b><span>Leagues</span></div><div><b>32</b><span>Clubs</span></div><div><b>138</b><span>Schools</span></div><div><b>0</b><span>Ads</span></div></div>
 </section>
 
 <section class="secc">
@@ -218,20 +233,9 @@ footer a{color:var(--texto);text-decoration:none}footer a:hover{color:var(--oro)
   </div>
 </section>
 
-<section class="secc">
-  <span class="etq aparece">The career</span>
-  <h2 class="titulo aparece">From the bench<span>to the front office</span></h2>
-  <p class="sub aparece">You arrive as one more guy. Play well and the coach trusts you; once you're in charge, the draft, the signings and the trades are yours.</p>
-  <div class="ventanas cuatro">
-    <div class="ventana aparece"><img src="../assets/en/carrera/1_banca.jpg" alt="Bench" loading="lazy"><div class="rot"><b>1</b><span>Bench</span></div></div>
-    <div class="ventana aparece"><img src="../assets/en/carrera/2_relevo.jpg" alt="Relief" loading="lazy"><div class="rot"><b>2</b><span>Relief</span></div></div>
-    <div class="ventana aparece"><img src="../assets/en/carrera/3_titular.jpg" alt="Starter" loading="lazy"><div class="rot"><b>3</b><span>Starter</span></div></div>
-    <div class="ventana aparece"><img src="../assets/en/carrera/4_mando.jpg" alt="Command" loading="lazy"><div class="rot"><b>4</b><span>Command</span></div></div>
-  </div>
-</section>
 
 <section class="secc">
-  <span class="etq aparece">New season</span>
+  <span class="etq aparece">Your season</span>
   <h2 class="titulo aparece">More career,<span>more yours</span></h2>
   <p class="sub aparece">Three games before week 1, an agent on the phone, dilemmas that pay off later and 32 teams to dress your way.</p>
   <div class="ventanas">
@@ -245,7 +249,7 @@ footer a{color:var(--texto);text-decoration:none}footer a:hover{color:var(--oro)
 </section>
 
 <section class="secc">
-  <span class="etq aparece">Version 1.17</span>
+  <span class="etq aparece">College and My House</span>
   <h2 class="titulo aparece">From college<span>to your house</span></h2>
   <p class="sub aparece">Four college years across 138 schools, a new running back career, the Canadian league, with three downs and a 110-yard field, and a house to furnish.</p>
   <div class="ventanas hd">
@@ -256,7 +260,7 @@ footer a{color:var(--texto);text-decoration:none}footer a:hover{color:var(--oro)
 </section>
 
 <section class="secc">
-  <span class="etq aparece">New · version 1.19</span>
+  <span class="etq aparece">Head coach</span>
   <h2 class="titulo aparece">From player<span>to head coach</span></h2>
   <p class="sub aparece">Retiring isn't the end: teams want you as a coach. Start in college, make the jump to the pros and choose how you run every game.</p>
   <div class="ventanas hd">
@@ -267,7 +271,7 @@ footer a{color:var(--texto);text-decoration:none}footer a:hover{color:var(--oro)
 </section>
 
 <section class="secc">
-  <span class="etq aparece">Coming soon · version 1.20</span>
+  <span class="etq aparece">New · version 1.20</span>
   <h2 class="titulo aparece">Step out into<span>the city</span></h2>
   <p class="sub aparece">From My House you step into the streets: drive your car or walk, stop by the bank and the dealership and visit your stadium. With fame, people recognize you.</p>
   <div class="ventanas hd">
@@ -281,7 +285,7 @@ footer a{color:var(--texto);text-decoration:none}footer a:hover{color:var(--oro)
 </section>
 
 <section class="secc">
-  <span class="etq aparece">Coming soon · version 1.20</span>
+  <span class="etq aparece">New · version 1.20</span>
   <h2 class="titulo aparece">Every stadium<span>lights up at night</span></h2>
   <p class="sub aparece">Lights that burst into stars, LED ribbons in club colors and screens with silhouettes. In all 189 stadiums in the game.</p>
   <div class="ventanas dos hd">
@@ -296,7 +300,15 @@ footer a{color:var(--texto);text-decoration:none}footer a:hover{color:var(--oro)
   <span class="etq aparece">What's new</span>
   <h2 class="titulo aparece">The game<span>keeps growing</span></h2>
   <div class="nuevo">
-    <div class="tanda aparece"><h3><span class="etq">Out now</span>1.19 · From player to head coach</h3><ul>
+    <div class="tanda aparece"><h3><span class="etq">Out now</span>1.20 · The city</h3><ul>
+      <li><b>The city</b><span>Step out of My House into the streets, by car or on foot.</span></li>
+      <li><b>Fame</b><span>People recognize you, ask for autographs and photos, and the paparazzi show up.</span></li>
+      <li><b>Career stories</b><span>Multi-week arcs: the promise, the hands, the draft steal.</span></li>
+      <li><b>JUMP!</b><span>Your receiver goes up for the ball before the corner.</span></li>
+      <li><b>Night stadiums</b><span>Lights that burst into stars, club LED ribbons and screens with silhouettes.</span></li>
+      <li><b>The pass map</b><span>Every pass you throw is saved in your profile.</span></li>
+    </ul></div>
+    <div class="tanda aparece"><h3><span class="etq">1.19</span>1.19 · From player to head coach</h3><ul>
       <li><b>Keep going as head coach</b><span>Retiring costs you nothing: your house, your cars and your money stay with you.</span></li>
       <li><b>Start in college</b><span>Pick a program and hand out scholarships, visits and calls to your recruits.</span></li>
       <li><b>The jump to the pros</b><span>Do well and a club offers you its sideline.</span></li>
@@ -368,30 +380,23 @@ footer a{color:var(--texto);text-decoration:none}footer a:hover{color:var(--oro)
       <li><b>Infernal</b><span>The fifth difficulty level. After Legend, there's only this.</span></li>
       <li><b>Pick your team</b><span>Before the draft: leave it to chance or trade into your team. The club that moves up for you makes you a starter.</span></li>
     </ul></div>
-    <div class="tanda viene aparece"><h3><span class="etq">Coming soon</span>1.20 · The city</h3><ul>
-      <li><b>The city</b><span>Step out of My House into the streets, by car or on foot.</span></li>
-      <li><b>Fame</b><span>People recognize you, ask for autographs and photos, and the paparazzi show up.</span></li>
-      <li><b>Career stories</b><span>Multi-week arcs: the promise, the hands, the draft steal.</span></li>
-      <li><b>JUMP!</b><span>Your receiver goes up for the ball before the corner.</span></li>
-      <li><b>Night stadiums</b><span>Lights that burst into stars, club LED ribbons and screens with silhouettes.</span></li>
-      <li><b>The pass map</b><span>Every pass you throw is saved in your profile.</span></li>
-    </ul></div>
   </div>
 </section>
 
 <section style="padding:clamp(40px,6vw,70px) 0">
-  <div class="secc" style="padding-top:0;padding-bottom:0"><span class="etq aparece">The playbook</span>
-  <h2 class="titulo aparece">Nine plays<span>to get it</span></h2></div>
-  <div class="carril" id="carril">
-    <figure><img src="../assets/en/jugadas/1_cada_down.jpg" alt="Play 01: every down is yours" loading="lazy"></figure>
-    <figure><img src="../assets/en/jugadas/2_mando.jpg" alt="Play 02: earn the command" loading="lazy"></figure>
-    <figure><img src="../assets/en/jugadas/3_mejora.jpg" alt="Play 03: upgrade your QB and your roster" loading="lazy"></figure>
-    <figure><img src="../assets/en/jugadas/4_draft.jpg" alt="Play 04: draft night" loading="lazy"></figure>
-    <figure><img src="../assets/en/jugadas/5_temporada.jpg" alt="Play 05: the season" loading="lazy"></figure>
-    <figure><img src="../assets/jugadas/6_legado.jpg" alt="Play 06: the legacy" loading="lazy"></figure>
-    <figure><img src="../assets/en/jugadas/7_creador.jpg" alt="Play 07: the play creator" loading="lazy"></figure>
-    <figure><img src="../assets/en/jugadas/8_visores.jpg" alt="Play 08: the scouts" loading="lazy"></figure>
-    <figure><img src="../assets/en/jugadas/9_gran_partido.jpg" alt="Play 09: the Big Game" loading="lazy"></figure>
+  <div class="secc" style="padding-top:0;padding-bottom:0"><span class="etq aparece">How it looks today</span>
+  <h2 class="titulo aparece">Ten screens<span>from 1.20</span></h2></div>
+  <div class="carril ancho" id="carril">
+    <figure><img src="../assets/hoy/en/01_puesto.jpg" alt="Pick your position" loading="lazy"></figure>
+    <figure><img src="../assets/hoy/en/02_snap.jpg" alt="Every snap is yours" loading="lazy"></figure>
+    <figure><img src="../assets/hoy/en/03_touch.jpg" alt="Tap your receiver" loading="lazy"></figure>
+    <figure><img src="../assets/hoy/en/04_rb.jpg" alt="As a RB" loading="lazy"></figure>
+    <figure><img src="../assets/hoy/en/05_jugadas.jpg" alt="Design your plays" loading="lazy"></figure>
+    <figure><img src="../assets/hoy/en/06_college.jpg" alt="From college to the draft" loading="lazy"></figure>
+    <figure><img src="../assets/hoy/en/07_casa.jpg" alt="My House" loading="lazy"></figure>
+    <figure><img src="../assets/hoy/en/08_accesorios.jpg" alt="Your accessories" loading="lazy"></figure>
+    <figure><img src="../assets/hoy/en/09_estadios.jpg" alt="Real stadiums" loading="lazy"></figure>
+    <figure><img src="../assets/hoy/en/10_anillo.jpg" alt="Win the ring" loading="lazy"></figure>
   </div>
   <div class="mueve"><button type="button" data-dir="-1" aria-label="Previous">◀</button><button type="button" data-dir="1" aria-label="Next">▶</button></div>
 </section>
@@ -407,6 +412,21 @@ footer a{color:var(--texto);text-decoration:none}footer a:hover{color:var(--oro)
       <img class="pixel" src="../assets/anillo_4.png" alt="Championship ring" loading="lazy">
     </div>
     <a class="boton primario aparece" href="https://apps.apple.com/app/id6816288775">Start your career</a>
+  </div>
+</section>
+
+<section class="secc" id="resenas">
+  <span class="etq aparece">Reviews</span>
+  <h2 class="titulo aparece">What players<span>are saying</span></h2>
+  <div class="nota aparece"><b>4.7</b><span>★★★★★ · App Store</span></div>
+  <p class="sub aparece">470+ ratings on the App Store, 4.7 out of 5. Here are a few, exactly as they wrote them.</p>
+  <div class="resenas">
+    <div class="resena aparece"><div class="estrellas">★★★★★</div><b>highly in-depth + fun football sim</b><p>“as someone that plays a lot of phone games.. this is definitely one of my top favorites so far and love every update”</p><span>Belidle · App Store</span></div>
+    <div class="resena aparece"><div class="estrellas">★★★★★</div><b>Keeps getting better and better.</b><p>“This game has came a long way. (…)”</p><span>Miami3535 · App Store</span></div>
+    <div class="resena aparece"><div class="estrellas">★★★★★</div><b>10/10</b><p>“Es increíble cuando te draftea un equipo y mas cuando eres face of the franchise y puedes administrar el roster (…)”</p><span>Chapelroan · App Store</span></div>
+    <div class="resena aparece"><div class="estrellas">★★★★★</div><b>Great Game</b><p>“This game is real fun. If you like football, you should give this a try!”</p><span>EduardoLindRiva · App Store</span></div>
+    <div class="resena aparece"><div class="estrellas">★★★★★</div><b>Muy entretenido</b><p>“(…) mecanicas nuevas y muchas escenas que lo hacen diferente”</p><span>magicmilik · App Store</span></div>
+    <div class="resena aparece"><div class="estrellas">★★★★★</div><b>Game is a 10/10</b><p>“everything is good (…)”</p><span>ravensflocktwice · App Store</span></div>
   </div>
 </section>
 
