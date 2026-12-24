@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<!-- /somoshow/: el link de la bio de SoMoShow (giveaway del jersey, 2026-12-23). Un solo link que
+     manda a cada quien a SU tienda, con la marca de la campaña para contar las descargas que trae:
+     - iPhone/iPad → App Store con ct=somoshow (+ pt, el token de proveedor de Apple: sin pt Apple ignora
+       el ct). Se cuentan en App Store Connect → Analytics → Campañas, y en el «App Downloads Detailed»
+       (columna Campaign).
+     - Android → Google Play con referrer UTM (utm_source=somoshow). Se cuentan en Play Console →
+       Estadísticas → adquisición por campaña UTM.
+     - Computadora → botones a las dos tiendas, con las mismas marcas.
+     El salto va en JS (no meta refresh) para que el navegador de Instagram/TikTok no se quede en blanco. -->
+<script>
+(function(){
+  var PT="";  // token de proveedor de Apple (App Store Connect → Analytics → Campañas → generar enlace)
+  var IOS="https://apps.apple.com/mx/app/id6816288775?ct=somoshow&mt=8"+(PT?"&pt="+PT:"");
+  var AND="https://play.google.com/store/apps/details?id=com.gonzoas.gridironlegacy&referrer=utm_source%3Dsomoshow%26utm_medium%3Dinfluencer%26utm_campaign%3Dgiveaway_jersey";
+  window.LINKS={ios:IOS,and:AND};
+  var ua=navigator.userAgent||"";
+  var esIOS=/iPhone|iPad|iPod/.test(ua)||(/Macintosh/.test(ua)&&navigator.maxTouchPoints>1);
+  if(esIOS){location.replace(IOS);}
+  else if(/Android/i.test(ua)){location.replace(AND);}
+})();
+</script>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pixel Football × SoMoShow</title>
+<meta name="description" content="Pixel Football: futbol americano hecho en México. Gratis en iPhone y Android.">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="Pixel Football × SoMoShow">
+<meta property="og:description" content="Futbol americano hecho en México. Gratis en iPhone y Android.">
+<meta property="og:image" content="https://pixelfootballapp.com/assets/og.jpg">
+<meta name="theme-color" content="#141B30">
+<link rel="icon" href="../assets/icono.png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/estilo.css">
+<style>
+body{min-height:100vh;background:linear-gradient(180deg,rgba(20,27,48,.55),var(--bg) 55%),url("../assets/estadio.jpg") center top/cover no-repeat fixed}
+main{max-width:480px;margin:0 auto;padding:48px 16px 32px;display:flex;flex-direction:column;align-items:center;text-align:center}
+.icono{width:112px;height:112px;border-radius:26px;border:3px solid var(--oro);box-shadow:0 10px 30px rgba(0,0,0,.5)}
+.marcador{margin-top:22px;padding:12px 24px}
+.leds{font-size:34px}
+.bio{margin-top:16px;color:var(--texto)}
+.bio .dim{display:block;font-size:15px}
+.lista{width:100%;display:flex;flex-direction:column;gap:14px;margin-top:28px}
+.lista .boton{font-size:17px;width:100%}
+footer{margin-top:32px;color:var(--dim);font-size:13px}
+</style>
+</head>
+<body>
+<main>
+  <img class="icono" src="../assets/icono.png" alt="Pixel Football">
+  <div class="marcador"><h1 class="leds">Pixel<span class="l2">Football</span></h1></div>
+  <p class="bio">Futbol americano hecho en México 🇲🇽<span class="dim">Gratis en iPhone y Android</span></p>
+  <nav class="lista">
+    <a class="boton primario" id="ios" href="https://apps.apple.com/mx/app/id6816288775?ct=somoshow&amp;mt=8">Descárgalo en la App Store</a>
+    <a class="boton secundario" id="and" href="https://play.google.com/store/apps/details?id=com.gonzoas.gridironlegacy&amp;referrer=utm_source%3Dsomoshow%26utm_medium%3Dinfluencer%26utm_campaign%3Dgiveaway_jersey">Disponible en Google Play</a>
+  </nav>
+  <footer>Pixel Football × SoMoShow · <a href="../privacidad">Privacidad</a></footer>
+</main>
+<script>document.getElementById("ios").href=LINKS.ios;document.getElementById("and").href=LINKS.and;</script>
+</body>
+</html>
