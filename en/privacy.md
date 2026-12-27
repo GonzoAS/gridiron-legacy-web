@@ -5,7 +5,7 @@ lang: en
 
 # Privacy policy · Pixel Football
 
-_Last updated: November 26, 2026: your save now has a cloud backup._
+_Last updated: December 26, 2026: the game counts, without your name, how the first minutes are played._
 
 Pixel Football is a quarterback career game for iPhone and Android made by
 Gonzalo Álvarez. This page explains, briefly and with no fine print, what the
@@ -17,13 +17,25 @@ game does with your data.
 - **It doesn't collect your contact details.** No name, email, location, contacts,
   photos, microphone or camera.
 - **It has no ads** and no advertising trackers.
-- **It doesn't use third-party analytics.** We don't know how much or how you play.
+- **It doesn't use third-party analytics** or trackers.
 - **It doesn't sell or share data** with anyone.
 
 ## What is stored on your phone
 
 Your save (your quarterback, his career, what you bought in the game) is stored
 on your device. Settings live only there.
+
+## Anonymous usage
+
+The game sends our own server (Supabase, in the United States) a few messages, each
+**only once**: "opened the game", "started creating a player", "created a player"
+(with the position, for example QB), "started and finished the camp", "started and
+finished the first game" and "came back on day 1, 3 or 7". They tell us where people
+get stuck in the first minutes so we can fix it. They are tied to a **random number**
+the game creates only for this, different from your cloud backup key; they carry no
+name, email or location, and your IP address is not stored. Only we see them, in
+aggregate: they are not sold, not shared, and not used for advertising or to track
+you.
 
 ## The cloud backup
 
@@ -32,8 +44,10 @@ game uploads a copy of your save to our server (Supabase, in the United States).
 There is no sign-up: the copy is tied to a **random key** the game creates and
 keeps on your phone (on iPhone, in the system keychain), not to your name or
 email. The copy holds what is in your save, including the name you gave your
-player. It is only used to give your progress back to you: it is not sold, not
-shared, and not used for advertising or to track you.
+player. It is used to give your progress back to you and, **without your name**,
+to count in aggregate how the game is played (for example, how far into the
+seasons people get). It is not sold, not shared, and not used for advertising or
+to track you.
 
 You can **delete it whenever you want** in the career menu → Settings → Cloud
 backup → Delete my backup. You can also ask by email with your code.
