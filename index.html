@@ -95,15 +95,6 @@ body{overflow-x:hidden;background:var(--bg)}
 .stats div:last-child{border-right:0}
 .stats b{display:block;color:var(--oro);font-size:40px;line-height:1}
 .stats span{display:block;color:var(--dim);font-size:12px;text-transform:uppercase;letter-spacing:.06em;margin-top:6px}
-/* LO NUEVO: tres gráficos de transmisión, uno por versión. */
-.nuevo{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px;margin-top:40px}
-.tanda{background:#0b0f1c;border:2px solid var(--edge);border-radius:12px;overflow:hidden}
-.tanda h3{display:flex;align-items:center;gap:12px;background:var(--panel);border-bottom:2px solid var(--edge);padding:12px 18px;font-size:20px;text-transform:uppercase}
-.tanda h3 .etq{font-size:12px;white-space:nowrap}
-.tanda.viene h3 .etq{background:transparent;color:var(--oro);border:2px solid var(--oro)}
-.tanda ul{list-style:none;display:grid;gap:12px;padding:18px}
-.tanda li b{display:block;text-transform:uppercase;letter-spacing:.04em;font-size:15px}
-.tanda li span{color:var(--dim);font-size:15px}
 /* EL LIBRO DE JUGADAS: los posts en un carril. */
 .carril{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:10px max(16px,calc((100vw - 1240px)/2 + 20px)) 26px;margin-top:36px;scrollbar-width:thin;scrollbar-color:var(--oro) transparent}
 .carril figure{flex:0 0 auto;width:min(78vw,360px);scroll-snap-align:center;border-radius:12px;overflow:hidden;border:2px solid var(--edge);background:var(--panel)}
@@ -188,8 +179,8 @@ footer a{color:var(--texto);text-decoration:none}footer a:hover{color:var(--oro)
   <a class="get" href="https://apps.apple.com/app/id6816288775">Descargar</a>
 </header>
 <div class="cinta" aria-hidden="true"><div class="corre">
-  <span>Ya en la App Store · versión 1.20</span><span>+28K descargas</span><span>★ 4.7 en la App Store</span><span>Ya en Google Play</span><span>Nuevo: la ciudad</span><span>Nuevo: estadios de noche</span><span>Nuevo: historias de carrera</span><span>La carrera de head coach</span><span>Ya en Google Play</span><span>Cuatro puestos: QB, RB, WR y TE</span><span>Cuatro ligas: americana, universitaria, canadiense y mexicana</span><span>College: 138 escuelas</span><span>El Versus 1 contra 1</span><span>Mi Casa: amuéblala y amplíala</span><span>1ro y 10 · cada down es tuyo</span><span>College → Draft → Salón de la Fama</span><span>32 equipos · 53 por roster</span><span>Sin anuncios · sin cuenta</span>
-  <span>Ya en la App Store · versión 1.20</span><span>+28K descargas</span><span>★ 4.7 en la App Store</span><span>Ya en Google Play</span><span>Nuevo: la ciudad</span><span>Nuevo: estadios de noche</span><span>Nuevo: historias de carrera</span><span>La carrera de head coach</span><span>Ya en Google Play</span><span>Cuatro puestos: QB, RB, WR y TE</span><span>Cuatro ligas: americana, universitaria, canadiense y mexicana</span><span>College: 138 escuelas</span><span>El Versus 1 contra 1</span><span>Mi Casa: amuéblala y amplíala</span><span>1ro y 10 · cada down es tuyo</span><span>College → Draft → Salón de la Fama</span><span>32 equipos · 53 por roster</span><span>Sin anuncios · sin cuenta</span>
+  <span>Ya en la App Store</span><span>+28K descargas</span><span>★ 4.7 en la App Store</span><span>Ya en Google Play</span><span>Nuevo: la ciudad</span><span>Nuevo: estadios de noche</span><span>Nuevo: historias de carrera</span><span>La carrera de head coach</span><span>Ya en Google Play</span><span>Cuatro puestos: QB, RB, WR y TE</span><span>Cuatro ligas: americana, universitaria, canadiense y mexicana</span><span>College: 138 escuelas</span><span>El Versus 1 contra 1</span><span>Mi Casa: amuéblala y amplíala</span><span>1ro y 10 · cada down es tuyo</span><span>College → Draft → Salón de la Fama</span><span>32 equipos · 53 por roster</span><span>Sin anuncios · sin cuenta</span>
+  <span>Ya en la App Store</span><span>+28K descargas</span><span>★ 4.7 en la App Store</span><span>Ya en Google Play</span><span>Nuevo: la ciudad</span><span>Nuevo: estadios de noche</span><span>Nuevo: historias de carrera</span><span>La carrera de head coach</span><span>Ya en Google Play</span><span>Cuatro puestos: QB, RB, WR y TE</span><span>Cuatro ligas: americana, universitaria, canadiense y mexicana</span><span>College: 138 escuelas</span><span>El Versus 1 contra 1</span><span>Mi Casa: amuéblala y amplíala</span><span>1ro y 10 · cada down es tuyo</span><span>College → Draft → Salón de la Fama</span><span>32 equipos · 53 por roster</span><span>Sin anuncios · sin cuenta</span>
 </div></div>
 
 <section class="heroe"><div class="luz"></div><div class="dentro">
@@ -271,7 +262,7 @@ footer a{color:var(--texto);text-decoration:none}footer a:hover{color:var(--oro)
 </section>
 
 <section class="secc">
-  <span class="etq aparece">Nuevo · versión 1.20</span>
+  <span class="etq aparece">Nuevo</span>
   <h2 class="titulo aparece">Sal a<span>la ciudad</span></h2>
   <p class="sub aparece">Desde Mi Casa sales a la calle: maneja tu coche o anda a pie, pasa por el banco y el concesionario y visita tu estadio. Con fama, la gente te reconoce.</p>
   <div class="ventanas hd">
@@ -285,7 +276,7 @@ footer a{color:var(--texto);text-decoration:none}footer a:hover{color:var(--oro)
 </section>
 
 <section class="secc">
-  <span class="etq aparece">Nuevo · versión 1.20</span>
+  <span class="etq aparece">Nuevo</span>
   <h2 class="titulo aparece">Cada estadio<span>prende de noche</span></h2>
   <p class="sub aparece">Focos que revientan en estrella, cintas LED con los colores del club y pantallas con silueta. En los 189 estadios del juego.</p>
   <div class="ventanas dos hd">
@@ -293,93 +284,6 @@ footer a{color:var(--texto);text-decoration:none}footer a:hover{color:var(--oro)
     <div class="ventana aparece"><img src="assets/noche/domo.jpg" alt="Un estadio techado" loading="lazy"><div class="rot"><b>Techado</b><span>Cintas LED del club</span></div></div>
     <div class="ventana aparece"><img src="assets/noche/lluvia.jpg" alt="Partido de noche con lluvia" loading="lazy"><div class="rot"><b>Clima</b><span>Noche, lluvia y tu partido</span></div></div>
     <div class="ventana aparece"><img src="assets/noche/estrella.jpg" alt="La grada de Buffalo de noche" loading="lazy"><div class="rot"><b>Grada</b><span>Llena y con sus focos</span></div></div>
-  </div>
-</section>
-
-<section class="secc">
-  <span class="etq aparece">Lo nuevo</span>
-  <h2 class="titulo aparece">El juego<span>no deja de crecer</span></h2>
-  <div class="nuevo">
-    <div class="tanda aparece"><h3><span class="etq">Ya disponible</span>1.20 · La ciudad</h3><ul>
-      <li><b>La ciudad</b><span>Sal de Mi Casa a la calle, en tu coche o a pie.</span></li>
-      <li><b>La fama</b><span>Te reconocen, te piden firma y foto, y llegan los paparazzis.</span></li>
-      <li><b>Historias de carrera</b><span>Arcos de varias semanas: la promesa, las manos, el robo del draft.</span></li>
-      <li><b>¡SALTA!</b><span>Tu receptor sube por el balón antes que el corner.</span></li>
-      <li><b>Estadios de noche</b><span>Focos en estrella, cintas LED del club y pantallas con silueta.</span></li>
-      <li><b>El mapa de pases</b><span>Cada pase tuyo queda guardado en tu ficha.</span></li>
-    </ul></div>
-    <div class="tanda aparece"><h3><span class="etq">1.19</span>1.19 · De jugador a head coach</h3><ul>
-      <li><b>Sigue de head coach</b><span>Al retirarte no pierdes nada: tu casa, tus coches y tu dinero siguen contigo.</span></li>
-      <li><b>Empiezas en el college</b><span>Eliges programa y repartes becas, visitas y llamadas a tus reclutas.</span></li>
-      <li><b>El salto a la liga profesional</b><span>Si te va bien, un club te ofrece su banquillo.</span></li>
-      <li><b>Cuatro formas de dirigir</b><span>Sólo cantar las jugadas, jugar el ataque, ataque y defensa, o simular.</span></li>
-      <li><b>El último baile</b><span>Al colgar los tacos puede llamarte un club cuya estrella se rompió.</span></li>
-      <li><b>Tu cromo de coach</b><span>Te retiras a los 65 y tu récord de banquillo queda en tu cromo.</span></li>
-    </ul></div>
-    <div class="tanda aparece"><h3><span class="etq">1.18</span>Más ligas, más puestos</h3><ul>
-      <li><b>Receptor y ala cerrada</b><span>Dos carreras nuevas: pide el balón en globo o en bala, y como WR gánate la titularidad.</span></li>
-      <li><b>El Versus</b><span>Reta a otra carrera 1 contra 1: tres series contra su defensa y gana el que más puntos haga.</span></li>
-      <li><b>La liga mexicana</b><span>Diez clubes, y tu agente te cambia de liga al cerrar la temporada.</span></li>
-      <li><b>Un tutorial por puesto</b><span>RB, WR y TE aprenden cada control antes de su primer drive.</span></li>
-      <li><b>Tu jugador, a tu gusto</b><span>Botas, mangas y guantes, 16 caras, 23 cortes, gorros, lentes y cadenas.</span></li>
-      <li><b>Infernal piensa</b><span>Te lee los ojos, se aprende tus rutas y se ajusta.</span></li>
-    </ul></div>
-    <div class="tanda aparece"><h3><span class="etq">1.17</span>El college</h3><ul>
-      <li><b>La carrera de college</b><span>Hasta cuatro temporadas en 138 escuelas, o directo al combine.</span></li>
-      <li><b>La carrera de corredor</b><span>Crea un running back: corres, atrapas y proteges a tu pasador.</span></li>
-      <li><b>La liga canadiense</b><span>Tres downs, campo de 110 yardas y doce por bando. Y puedes saltar de liga.</span></li>
-      <li><b>Empiezas en un toque</b><span>Eliges puesto y liga, haces a tu jugador y decides: college, playoffs o combine.</span></li>
-      <li><b>Mi Casa</b><span>Camina por tu casa, cómprale muebles, acomódalos y amplíala.</span></li>
-      <li><b>El scrimmage</b><span>Práctica ilimitada desde el vestidor, sin gastar la semana.</span></li>
-    </ul></div>
-    <div class="tanda aparece"><h3><span class="etq">1.16</span>Tus festejos</h3><ul>
-      <li><b>Tus festejos</b><span>Arma tu rotación de tres, también de a dos.</span></li>
-      <li><b>Guardar a medio partido</b><span>Sigues justo donde lo dejaste.</span></li>
-      <li><b>Un partido más fluido</b><span>Arranca sin tirones y corre más suave.</span></li>
-      <li><b>La defensa finta</b><span>El rival disfraza su frente antes del snap.</span></li>
-      <li><b>La patada a dos toques</b><span>El ¡HUT! congela la potencia y otro toque patea.</span></li>
-      <li><b>En portugués</b><span>El juego entero en portugués de Brasil.</span></li>
-    </ul></div>
-    <div class="tanda aparece"><h3><span class="etq">1.15</span>Dilemas</h3><ul>
-      <li><b>Dilemas y entrevistas</b><span>Lo que respondes se cobra semanas después.</span></li>
-      <li><b>El pase por toque</b><span>TAP: el balón va a la ruta. TAP PRO: tú mandas. Con tutorial en la Academia.</span></li>
-      <li><b>Balón de cuero</b><span>La atrapada va a las manos del receptor.</span></li>
-      <li><b>La patada en tres toques</b><span>¡HUT!, paras la mira y otro toque para la potencia.</span></li>
-      <li><b>Mejoras por tramos</b><span>Mejorar a un compañero cuesta como mejorar a tu QB.</span></li>
-      <li><b>Tu compañero es un cromo</b><span>Ficha de colección, y la banca de RB, WR y TE a mano.</span></li>
-    </ul></div>
-    <div class="tanda aparece"><h3><span class="etq">1.13 · 1.14</span>Un QB con vida</h3><ul>
-      <li><b>El editor de equipos</b><span>Nombre, sigla y colores de los 32 equipos. Compra única.</span></li>
-      <li><b>La pretemporada</b><span>Tres juegos para ganarte al coach y dominar el libro.</span></li>
-      <li><b>Los receptores fintan</b><span>Venden el paso contrario y el cubridor puede morder.</span></li>
-      <li><b>Tu agente te llama</b><span>Apariciones, refuerzos y cláusulas cada semana.</span></li>
-      <li><b>El draft de tele</b><span>Cinco rondas, con la sala y el reloj arriba.</span></li>
-      <li><b>Discord e Instagram</b><span>La comunidad, a un toque del menú de carreras.</span></li>
-    </ul></div>
-    <div class="tanda aparece"><h3><span class="etq">1.11 · 1.12</span>Un mercado de verdad</h3><ul>
-      <li><b>El mercado ya no es tienda</b><span>Por un titular de 80 o más das un jugador o un pick.</span></li>
-      <li><b>Los intocables</b><span>El mejor de cada club no se vende en temporada.</span></li>
-      <li><b>La sala de video</b><span>Seis coaches, pizarras y el haz del proyector.</span></li>
-      <li><b>La puerta Playbook</b><span>Tus jugadas y tu playbook, desde el vestidor.</span></li>
-      <li><b>La patada en el playbook</b><span>Sólo un tiempo fuera deshace tu decisión.</span></li>
-      <li><b>La pizarra neón</b><span>La serie narrada con los 22, quién la hizo y quién la cerró.</span></li>
-    </ul></div>
-    <div class="tanda aparece"><h3><span class="etq">1.10</span>La despedida</h3><ul>
-      <li><b>La despedida</b><span>Al retirarte, el estadio te recibe con tus trofeos y tus anillos.</span></li>
-      <li><b>Los retirados</b><span>Un álbum de cromos guarda los números de cada carrera retirada.</span></li>
-      <li><b>Menos intercepciones</b><span>El defensivo solo ya no roba seguro y el simulado paga lo suyo.</span></li>
-      <li><b>El 99 se separa</b><span>Tu receptor rápido saca ventaja y el rusher corre lo que dice su ficha.</span></li>
-      <li><b>La noche de playoffs</b><span>El bracket marca en dorado tu camino al Gran Partido.</span></li>
-      <li><b>Patrimonio de vitrina</b><span>Tu casa, tus coches y tu yate en grande, cada uno en su escenario.</span></li>
-    </ul></div>
-    <div class="tanda aparece"><h3><span class="etq">1.9</span>Duelo e Infernal</h3><ul>
-      <li><b>Duelo de QB</b><span>La intro parte la pantalla: los dos QB calientan a la vez, cada uno en su mitad.</span></li>
-      <li><b>Estelas del pase</b><span>Veinte estelas para tu lanzamiento, en la repetición y en la tienda.</span></li>
-      <li><b>La ruleta del audible</b><span>Diez rutas en la rueda, en espejo según el lado de tu receptor.</span></li>
-      <li><b>La banda en la pausa</b><span>La energía de cada uno, el reparto de balones y un informe de dónde atacar.</span></li>
-      <li><b>Infernal</b><span>El quinto nivel de dificultad. Después de Leyenda, sólo esto.</span></li>
-      <li><b>Elige tu club</b><span>Antes del draft: al azar o tu club por trade. El que sube por ti te hace titular.</span></li>
-    </ul></div>
   </div>
 </section>
 
